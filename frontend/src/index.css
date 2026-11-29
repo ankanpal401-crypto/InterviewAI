@@ -1,0 +1,313 @@
+@import "tailwindcss";
+
+/* =================================
+   1. GLOBAL SETTINGS
+================================= */
+
+:root {
+    font-family: Inter, Arial, sans-serif;
+    color: #f8fafc;
+    background: #080d1b;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    width: 100%;
+    background: #080d1b;
+    color: #f8fafc;
+    font-family: Inter, Arial, sans-serif;
+    /* Text wrapping fix */
+    word-break: normal;
+    overflow-wrap: normal;
+    white-space: normal;
+    letter-spacing: normal;
+    line-height: 1.5;
+}
+
+
+/* =================================
+   2. TEXT FIX
+================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+label,
+button,
+a,
+li {
+    word-break: normal;
+    overflow-wrap: break-word;
+    letter-spacing: normal;
+}
+
+p {
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.2;
+}
+
+.whitespace-pre-wrap {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* =================================
+   3. DEFAULT ELEMENTS
+================================= */
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+input,
+textarea,
+select {
+    color: white;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #64748b;
+}
+
+select option {
+    background: #131e33;
+    color: white;
+}
+
+
+/* =================================
+   4. SCROLLBAR
+================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080d1b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+
+/* =================================
+   5. PAGE CONTAINER
+================================= */
+
+.page-container {
+    min-height: 100vh;
+    width: 100%;
+    background: #080d1b;
+    color: #f8fafc;
+}
+
+
+/* =================================
+   6. CARD DESIGN
+================================= */
+
+.card {
+    background: #131e33;
+    border: 1px solid #26344d;
+    border-radius: 16px;
+    padding: 24px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    border-color: #3978f6;
+}
+
+
+/* =================================
+   7. BUTTON DESIGN
+================================= */
+
+.primary-button {
+    background: linear-gradient(135deg, #3978f6, #8757ed);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.primary-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(57, 120, 246, 0.25);
+}
+
+.secondary-button {
+    background: #1e293b;
+    color: white;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.secondary-button:hover {
+    background: #334155;
+}
+
+
+/* =================================
+   8. GRADIENT TEXT
+================================= */
+
+.gradient-text {
+    background: linear-gradient(90deg, #60a5fa, #a78bfa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+
+/* =================================
+   9. FORM ELEMENTS
+================================= */
+
+.form-input {
+    width: 100%;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 13px 15px;
+    color: white;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: #3978f6;
+    box-shadow: 0 0 0 3px rgba(57, 120, 246, 0.15);
+}
+
+.form-input::placeholder {
+    color: #64748b;
+}
+
+
+/* =================================
+   10. ANIMATIONS
+================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes pulseGlow {
+    0%,
+    100% {
+        box-shadow: 0 0 10px rgba(59, 130, 246, 0.15);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(59, 130, 246, 0.35);
+    }
+}
+
+.pulse-glow {
+    animation: pulseGlow 2s infinite;
+}
+
+
+/* =================================
+   11. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+    .card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .card {
+        padding: 18px;
+    }
+    .primary-button,
+    .secondary-button {
+        padding: 11px 17px;
+    }
+    h1 {
+        font-size: 28px;
+    }
+}
+
+
+/* =================================
+   12. ACCESSIBILITY
+================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: 3px;
+}
