@@ -22,7 +22,7 @@ import {
 
 import "./WrittenInterview.css";
 
-const API_URL = "http://127.0.0.1:5000/api/ai-interview/turn";
+const API_URL = "https://interviewai-bjup.onrender.com/api/ai-interview/turn";
 const MAX_QUESTIONS = 5;
 
 function WrittenInterview() {

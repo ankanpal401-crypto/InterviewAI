@@ -75,7 +75,7 @@ function InterviewResult() {
       }
 
       const response = await fetch(
-        "http://127.0.0.1:5000/api/interviews/",
+        "https://interviewai-bjup.onrender.com/api/interviews/",
         {
           method: "POST",
           headers: {
